@@ -1,0 +1,22 @@
+<section style="min-height:calc(100vh - 72px);display:grid;place-items:center">
+	<div class="card" style="width:100%;max-width:480px;padding:1.5rem">
+		<h2 style="margin:0 0 .5rem 0">Create your account</h2>
+		<p class="muted" style="margin:0 0 1.25rem 0">Join us to start shopping</p>
+		<form [formGroup]="form" (ngSubmit)="submit()" novalidate style="display:grid;gap:.75rem">
+			<label style="display:grid;gap:.4rem">
+				<span class="muted">Username</span>
+				<input class="input" type="text" formControlName="username" placeholder="Enter username" />
+			</label>
+			<label style="display:grid;gap:.4rem">
+				<span class="muted">Email</span>
+				<input class="input" type="email" formControlName="email" placeholder="Enter email" />
+			</label>
+			<label style="display:grid;gap:.4rem">
+				<span class="muted">Password</span>
+				<input class="input" type="password" formControlName="password" placeholder="Enter password" />
+			</label>
+			<button class="btn" type="submit" [disabled]="loading || form.invalid">{{ loading ? 'Creating…' : 'Create account' }}</button>
+			<p style="color:#fca5a5" *ngIf="error">{{ error }}</p>
+		</form>
+	</div>
+</section> 

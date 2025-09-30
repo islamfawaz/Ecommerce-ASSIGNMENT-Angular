@@ -1,0 +1,26 @@
+{
+	"/api": {
+		"target": "https://localhost:7289",
+		"secure": false,
+		"changeOrigin": true,
+		"logLevel": "debug"
+	},
+	"/auth": {
+		"target": "https://localhost:7289",
+		"secure": false,
+		"changeOrigin": true,
+		"logLevel": "debug"
+	},
+	"/products": {
+		"target": "https://localhost:7289",
+		"secure": false,
+		"changeOrigin": true,
+		"logLevel": "debug"
+	},
+	"/images": {
+		"target": "https://localhost:7289",
+		"secure": false,
+		"changeOrigin": true,
+		"logLevel": "debug"
+	}
+} 
